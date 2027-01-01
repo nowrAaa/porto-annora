@@ -27,6 +27,17 @@ window.PORTFOLIO = {
 
   projects: [
     {
+      title: "CUCI.IN",
+      image: "assets/projects/cuciin-1.png",
+      imageAlt: "Tampilan aplikasi CUCI.IN",
+      meta: "Website, 2026",
+      desc: "Platform layanan Laundry Kiloan & Satuan Modern & Real-Time.",
+      tags: ["Laravel", "PostgreSQL", "Alpine.js", "Blade"],
+      links: [
+        { label: "GitHub", url: "https://github.com/Maulanahb/CUCI.IN"},
+        { label: "Website", url: "https://portal-cuciin.web.id/"}, ]
+    },
+    {
       title: "PetLink",
       image: "assets/projects/petlink-1.png",
       imageAlt: "Tampilan aplikasi PetLink",
